@@ -61,7 +61,7 @@ Note the command is going to vary depending on where Python is installed on your
 - Introduce validation of various fields and conditions before **Convert** option is made available to click; this includes: making sure the fractions sum to 1, and the elements, basis and number of atoms are defined.
 - Validation ensures no faulty inputs are given by the user before calculation is attempted. The validation also outputs useful errors to the screen guiding the user on what they must remediate. 
 - Introduction of validation coincides with the removal of the "lock in compound" box. This is much better as the functionality is now dynamic depending on user input. 
-- Introduce support for maximum 6 elements per constituent. 
+- Introduce support for maximum 5 elements per constituent. 
 - Rename "compound" to "constituent" as this is more scientifically accurate in the case of a constituent consisting of a single element e.g. O<sub>2</sub>
 - Introduce dark theme which is more aesthetically pleasing, professional and easier on the eye. 
 - Overhaul of main menu, now grouped into "Tools" and "About" sections. 
